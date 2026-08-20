@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>COOLBREEZE — Instagram Concept</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef5f8;font-family:Arial,Helvetica,sans-serif;color:#102a43}
+.phone{width:min(430px,100%);margin:24px auto;background:#fff;min-height:100vh;box-shadow:0 8px 40px #78909c55}
+.top{height:52px;border-bottom:1px solid #e6edf1;display:flex;align-items:center;justify-content:space-between;padding:0 16px;font-size:22px}
+.brand{font-weight:800;letter-spacing:-.5px}
+.profile{padding:18px 16px 10px}
+.row{display:flex;gap:18px;align-items:center}
+.logo{width:82px;height:82px;border-radius:50%;background:linear-gradient(145deg,#063b66,#5ed8ef);display:grid;place-items:center;color:#fff;font-size:22px;font-weight:900;border:4px solid #fff;box-shadow:0 0 0 1px #dce8ee}
+.stats{display:flex;flex:1;justify-content:space-around;text-align:center}
+.stats b{display:block;font-size:16px}.stats span{font-size:11px;color:#667}
+.bio{margin-top:12px;font-size:13px;line-height:1.45}.bio strong{font-size:15px}
+.pills{display:flex;gap:8px;margin-top:12px}.pill{border:1px solid #d7e4ea;border-radius:8px;padding:7px 12px;font-size:12px;flex:1;text-align:center;background:#fafcfd}
+.highlights{display:flex;gap:16px;padding:10px 14px 16px;overflow:hidden}
+.hl{text-align:center;font-size:10px;min-width:55px}.circle{width:54px;height:54px;border-radius:50%;background:#e9f7fb;border:1px solid #c9eaf2;display:grid;place-items:center;font-size:20px;margin:auto auto 5px}
+.tabs{display:flex;border-top:1px solid #e6edf1;border-bottom:1px solid #e6edf1}
+.tab{flex:1;text-align:center;padding:11px;font-size:18px;color:#8293a0}.tab.active{color:#123b59;border-bottom:2px solid #123b59}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:#fff}.post{aspect-ratio:1/1;position:relative;overflow:hidden;background:linear-gradient(145deg,#d9f4fb,#78cfe2 50%,#073c68);display:flex;align-items:flex-end;padding:10px;color:white}
+.post:nth-child(3n){background:linear-gradient(145deg,#f7fbfd,#b8eaf3 45%,#0b527e)}
+.post:nth-child(3n+2){background:linear-gradient(145deg,#062e50,#2f93b5 60%,#dff8fc)}
+.fashion{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:70px;opacity:.9;filter:drop-shadow(0 8px 7px #0004)}
+.label{position:relative;font-size:10px;font-weight:700;letter-spacing:.7px;text-shadow:0 1px 5px #0008}
+.reel:after{content:"REEL";position:absolute;top:7px;right:7px;background:#0009;padding:4px 6px;border-radius:5px;font-size:8px}
+.section{padding:18px 16px 8px;font-weight:800;font-size:15px}
+.footer{text-align:center;padding:20px;color:#789;font-size:11px}
+</style>
+</head>
+<body>
+<div class="phone">
+  <div class="top"><span>⌁</span><span class="brand">coolbreeze</span><span>♡</span></div>
+  <section class="profile">
+    <div class="row">
+      <div class="logo">CB</div>
+      <div class="stats">
+        <div><b>24</b><span>Posts</span></div>
+        <div><b>12.8K</b><span>Followers</span></div>
+        <div><b>186</b><span>Following</span></div>
+      </div>
+    </div>
+    <div class="bio"><strong>COOLBREEZE</strong><br>
+      ❄️ Fashion that keeps you fresh<br>
+      Breathable • Comfortable • Stylish<br>
+      Made for hot days & active moments<br>
+      <b>Feel Fresh. Look Cool.</b>
+    </div>
+    <div class="pills"><div class="pill">Follow</div><div class="pill">Message</div><div class="pill">Contact</div></div>
+  </section>
+  <div class="highlights">
+    <div class="hl"><div class="circle">✦</div>NEW</div>
+    <div class="hl"><div class="circle">♀</div>WOMEN</div>
+    <div class="hl"><div class="circle">♂</div>MEN</div>
+    <div class="hl"><div class="circle">♧</div>KIDS</div>
+    <div class="hl"><div class="circle">★</div>REVIEWS</div>
+    <div class="hl"><div class="circle">%</div>OFFERS</div>
+  </div>
+  <div class="tabs"><div class="tab active">▦</div><div class="tab">▶</div><div class="tab">♡</div></div>
+  <div class="grid">
+    <div class="post"><div class="fashion">👗</div><div class="label">NEW SUMMER DROP</div></div>
+    <div class="post"><div class="fashion">👔</div><div class="label">MEN'S COLLECTION</div></div>
+    <div class="post reel"><div class="fashion">❄️</div><div class="label">FEEL FRESH. LOOK COOL.</div></div>
+    <div class="post"><div class="fashion">👚</div><div class="label">WOMEN • LIGHTWEIGHT</div></div>
+    <div class="post"><div class="fashion">💨</div><div class="label">BREATHABLE FABRIC</div></div>
+    <div class="post reel"><div class="fashion">🧥</div><div class="label">SUMMER RUNWAY</div></div>
+    <div class="post"><div class="fashion">🧒</div><div class="label">KIDS COLLECTION</div></div>
+    <div class="post"><div class="fashion">☀️</div><div class="label">DESIGNED FOR HOT DAYS</div></div>
+    <div class="post reel"><div class="fashion">🌊</div><div class="label">MOVE. BREATHE. LIVE.</div></div>
+    <div class="post"><div class="fashion">🤵</div><div class="label">SMART & COOL</div></div>
+    <div class="post"><div class="fashion">★</div><div class="label">YOUR COOLBREEZE REVIEW</div></div>
+    <div class="post"><div class="fashion">10%</div><div class="label">FIRST ORDER • FREE DELIVERY</div></div>
+  </div>
+  <div class="section">Featured Reels</div>
+  <div style="padding:0 12px 14px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px">
+    <div style="height:150px;border-radius:12px;background:linear-gradient(160deg,#0a426c,#70d8ea);display:grid;place-items:center;color:#fff;font-size:36px">▶</div>
+    <div style="height:150px;border-radius:12px;background:linear-gradient(160deg,#dff8fc,#268cae);display:grid;place-items:center;color:#fff;font-size:36px">▶</div>
+    <div style="height:150px;border-radius:12px;background:linear-gradient(160deg,#062f51,#bdeff7);display:grid;place-items:center;color:#fff;font-size:36px">▶</div>
+  </div>
+  <div class="footer">Concept Instagram page • COOLBREEZE • Academic Project</div>
+</div>
+</body></html>
